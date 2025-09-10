@@ -1,0 +1,75 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 16px;
+}
+
+main { 
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+#projects,
+#todos {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+h2 { margin: 0 0 10px; }
+
+ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0 0 12px; }
+
+li { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 8px; 
+    padding: 8px 10px; 
+    border: 1px solid #eee; 
+    border-radius: 8px; 
+    margin-bottom: 8px; 
+}
+
+li.active { 
+    background: #f4f8ff; 
+    border-color: #cfe2ff; 
+}
+
+form { 
+    display: flex; 
+    gap: 8px; 
+    flex-wrap: wrap; 
+}
+
+button { cursor: pointer; }
+
+.badge { 
+    padding: 2px 6px; 
+    border-radius: 999px; 
+    font-size: 12px; 
+    border: 1px solid #ddd; 
+}
+
+.badge.low { 
+    background:#f6fff6; 
+}
+
+.badge.normal { 
+    background:#f7f7ff; 
+}
+
+.badge.high { 
+    background:#fff5f5; 
+    border-color:#ffb3b3; 
+}
+
+.todo-title.done { 
+    text-decoration: line-through; 
+    opacity:.7; 
+}
